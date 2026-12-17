@@ -4,8 +4,9 @@
 
 # GZIST DormSignin
 
-**广州理工学院智能查寝 · Windows 自动签到辅助客户端 · MyGO!!!!!**
+**广州理工学院智能查寝 · Windows 自动签到辅助客户端 · MyGO!!!!!（已失效 / 停止维护）**
 
+![Status](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%B7%B2%E5%A4%B1%E6%95%88%20%2F%20%E5%81%9C%E6%AD%A2%E7%BB%B4%E6%8A%A4-D93F0B)
 [![License](https://img.shields.io/github/license/xiaomai1011/GZIST-DormSignin-Baiyun?color=7777AA)](LICENSE)
 <br>
 ![Windows](https://img.shields.io/badge/Windows-10%201809%2B%20%7C%2011-0078D4?logo=windows&logoColor=white)
@@ -18,6 +19,13 @@
 </div>
 
 ---
+
+> [!CAUTION]
+> **本项目已失效，并已停止维护。**
+>
+> 学校已彻底封堵原有自动签到链路，包括 `v2.0.20` 在内的所有历史版本均**无法再用于自动签到**。
+>
+> 本仓库不再尝试绕过、不再适配新机制、也不再发布更新，仅作为历史归档与 Go + MyGo 桌面端代码参考保留。请通过学校官方渠道按规定正常完成签到。
 
 填入学号和密码后，程序常驻托盘，默认在 **每天 21:30 / 21:40 / 21:50 / 22:00 尝试宿舍查寝签到**。支持本地算式验证码识别、浏览器隐藏及任务间复用，保留 MyGO!!!!!／长崎爽世的金色主题。正常条件满足时自动完成；学校要求二次验证时，仍需本人处理。
 
@@ -35,7 +43,7 @@
 
 > Go + [MyGo](https://github.com/egoist/mygo) 框架重写：核心思路全部来自 [skylinejoin/Gzist-bedcheak-huizhou-](https://github.com/skylinejoin/Gzist-bedcheak-huizhou-)（原惠州校区脚本版），由原 PowerShell 脚本移植为 Go，并持续补充回归测试；计划任务、wscript、vbs 全部退役，改为**常驻托盘 + 内置调度**。
 
-## 🆕 2.0.20 更新与实测
+## 📦 历史归档：2.0.20 更新与实测（已失效）
 
 [查看完整更新说明](docs/releases/v2.0.20.md) · [下载最新版本](https://github.com/xiaomai1011/GZIST-DormSignin-Baiyun/releases/latest)
 
